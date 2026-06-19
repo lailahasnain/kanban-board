@@ -1,7 +1,7 @@
 # Kanban Board – Order Management System
 
 ## Live Demo
-[Link to be added after Vercel deployment]
+https://kanban-board-bice-phi.vercel.app/
 
 ---
 
